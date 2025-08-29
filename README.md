@@ -7,5 +7,5 @@ Expo React Native Boilerplate is a React Native boilerplate with Expo and Typesc
 ### Installation
 
 ```bash
-npx create-expo-app@latest myAppName -t https://github.com/fathisiddiqi/expo-boilerplate#offline-first-app
+npx create-expo-app@latest myAppName -t https://github.com/codefta/expo-boilerplate/tree/main/offline-first-app
 ```
